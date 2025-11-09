@@ -12,6 +12,8 @@ Permite crear, modificar o eliminar turnos, asegurando que no existan colisiones
 Módulo de visualización de agenda
 Muestra los turnos programados en formato de calendario o lista. Incluye opciones para filtrar por usuario, fecha o estado (pendiente, atendido, cancelado.
 
+<img width="449" height="439" alt="image" src="https://github.com/user-attachments/assets/4b4e4074-63e2-4e77-a460-beff59f6c57d" />
+ 
 ###  2.2 Funciones del producto
 El Sistema de Asignación de Turnos (SAT) tiene como objetivo automatizar el proceso de reserva y control de citas, reemplazando el registro manual en hojas de cálculo o agendas de papel.
 Las principales funciones que ofrece son las siguientes:
@@ -38,26 +40,12 @@ Antes de registrar un nuevo turno, el sistema valida que la franja horaria no es
 **Generar reportes o listados:**
 Permite obtener listados de citas por fecha, usuario o estado, que pueden exportarse o imprimirse para control administrativo
 
-<img width="449" height="439" alt="image" src="https://github.com/user-attachments/assets/4b4e4074-63e2-4e77-a460-beff59f6c57d" />
-
-
 ### 2.3 Clases y característiCas de usuario
-El sistema contempla dos tipos principales de usuarios, cada uno con diferentes responsabilidades y permisos dentro de la aplicación:
-Administrador
-Tiene acceso completo al sistema.
-Puede gestionar usuarios, crear cuentas nuevas o modificar las existentes.
-Es responsable de definir horarios disponibles y configurar los parámetros del sistema (por ejemplo, duración de los turnos o límites diarios).
-Puede consultar, editar y eliminar turnos, así como generar reportes de actividad.
-Tiene acceso al módulo de configuración y mantenimiento de la base de datos.
-Cliente o usuario estándar
-Puede registrarse en el sistema e iniciar sesión con sus credenciales personales.
-Puede agendar un turno seleccionando fecha y hora disponibles.
-Puede modificar o cancelar sus turnos antes de la fecha programada.
-Tiene acceso a su historial de turnos y puede revisar los datos de sus próximas citas.
-Características generales de los usuarios
-Se asume que los usuarios poseen conocimientos básicos de informática, como manejo de teclado, mouse y navegación en una interfaz gráfica.
-No se requiere experiencia previa en programación o administración de bases de datos.
-Los usuarios deben mantener la confidencialidad de sus credenciales de acceso.
+| **Clase de Usuario** | **Descripción** | **Frecuencia de Uso** | **Nivel Técnico** | **Funciones Principales** |
+|-----------------------|-----------------|------------------------|-------------------|----------------------------|
+| **Administrador** | Usuario con acceso completo al sistema. Es responsable de la configuración general, mantenimiento de la base de datos y control de usuarios. | Alta | Avanzado | - Gestionar usuarios (crear, editar, eliminar cuentas).<br>- Definir horarios y parámetros del sistema (duración de turnos, límites diarios).<br>- Crear, editar o eliminar turnos.<br>- Generar reportes de actividad y estadísticas.<br>- Supervisar el funcionamiento general del sistema. |
+| **Cliente o Usuario Estándar** | Persona que utiliza el sistema para agendar, modificar o cancelar sus turnos. Representa el grupo principal de usuarios del sistema. | Altísima | Básico | - Registrarse y autenticarse en el sistema.<br>- Agendar turnos seleccionando fecha y hora disponible.<br>- Modificar o cancelar turnos antes de la fecha programada.<br>- Consultar su historial de turnos y próximas citas.<br>- Recibir notificaciones o recordatorios de atención. |
+
 
 ### 2.4 Entorno operativo
 * Lenguaje: Python 
