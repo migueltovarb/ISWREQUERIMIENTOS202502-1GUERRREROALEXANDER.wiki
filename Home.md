@@ -1,25 +1,14 @@
-### **Descripción**
-**como**:Registro de nuevos usuarios 
-**Quiero**registrar nuevos usuarios
-**para**almacenarlos y asignar turnos
+**PROYECTO FINAL – SISTEMA DE GESTIÓN DE TURNOS PARA LABORATORIOS**
 
-
-*Criterios de aceptación:*
-
-1. SE Presenta una pagina con un formulario que contiene los siguientes campos:
-
--  Nombre: Cadena de caracteres de mínimo 1 y máximo 100 *obligatorio.
-- # de Documento: Numero entero de mínimo 7 y máximo 12 *obligatorio.
-- Correo electrónico: Cadena de caracteres de máximo 80 /opcional.
-- # telefónico: Numero entero de mínimo 7 y máximo 10
-
-
-2.  campos vacíos y botones.()()()()()()()
- #boton de registrar
- #boton  de cancelar
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/c13dec0f-4060-48ad-9c0a-22a8869c19ff" />
+<img width="251" height="248" alt="image" src="https://github.com/user-attachments/assets/d2cfae27-1ace-4840-8b56-3f781010152a" />
 
 
 
+* *Nombre:Jesus Alexander Guerrero Cupacan*
+* *profesor:Miguel Angel Tovar*
+* *tema:sistema de gestion de turnos en laboratorio* 
+* *fecha:9 De Noviembre*
 
-![alt](url)
+**descripcion del proyecto**
+El proyecto consiste en desarrollar un Sistema de Gestión de Turnos para un laboratorio de  Su objetivo principal es eliminar las filas de espera  y el papeleo desorganizado y permitir que el personal autorizado atienda a los usuarios de manera ordenada y eficiente.
+lo que busca este proyecto es permitir la gestión de reserva y control de turnos de manera automatizada 
