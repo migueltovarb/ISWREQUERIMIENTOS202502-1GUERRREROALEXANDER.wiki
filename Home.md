@@ -14,9 +14,3 @@ El proyecto consiste en desarrollar un Sistema de Gestión de Turnos para un lab
 lo que busca este proyecto es permitir la gestión de reserva y control de turnos de manera automatizada 
 
 
-##subpaginas#
--[[home/1,1]]
-Introducción
-
--[[home/1,1]]
-Introducción
